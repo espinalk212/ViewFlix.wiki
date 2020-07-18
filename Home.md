@@ -5,3 +5,4 @@ Welcome to the ViewFlix wiki!
 
 * [MVP List](https://github.com/espinalk212/ViewFlix/wiki/MVP-List)
 * [Schema](https://github.com/espinalk212/ViewFlix/wiki/Schema)
+* [Frontend Routes and Components](https://github.com/espinalk212/ViewFlix/wiki/Frontend-Routes-and-Components)
