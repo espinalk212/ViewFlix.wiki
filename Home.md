@@ -2,4 +2,4 @@ Welcome to the ViewFlix wiki!
 
 # ViewFlix Design Docs
 
-* https://github.com/espinalk212/ViewFlix/wiki/MVP-List
+[MVP List](https://github.com/espinalk212/ViewFlix/wiki/MVP-List)
