@@ -23,8 +23,8 @@
 `id` | `integer` | `not null, indexed, unique` |
 `title` | `string` | `not null` |
 `description`| `text` | `not null` |
-`genre` | `string` | `not null`, `indexed` |
-`rating` | `integer` | `not null`, `indexed` |
+`genre` | `string` | `not null, indexed` |
+`rating` | `integer` | `not null, indexed` |
 `created_at`| `datetime` | `not null` |
 `updated_at` | `datetime` | `not null` |
 
