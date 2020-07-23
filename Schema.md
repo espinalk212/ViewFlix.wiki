@@ -1,6 +1,6 @@
 # Postgres Schema
 ***
-## `user` 
+## `users` 
 
 **Column Name** | **Data Type**  | **Details**
 ------------ | ------------- | ------------ 
@@ -13,7 +13,7 @@
 `updated_at` | `datetime` | `not null` |
 
 * has_many: playlists
-* has_many: videos
+* has_many: videos through: playlists
 
 ***
 ## `videos` 
@@ -28,10 +28,12 @@
 `created_at`| `datetime` | `not null` |
 `updated_at` | `datetime` | `not null` |
 
-* belongs_to: user
+* has_many: playlists
+* has_many: users through: playlists
+
 
 ***
-## `playlist` 
+## `playlists` 
 
 **Column Name** | **Data Type**  | **Details**
 ------------ | ------------- | ------------ 
