@@ -12,6 +12,8 @@
 `created_at` | `datetime` | `not null` |
 `updated_at` | `datetime` | `not null` |
 
+* has_many: playlists,
+* has_many: videos
 
 ***
 ## `videos` 
@@ -26,6 +28,7 @@
 `created_at`| `datetime` | `not null` |
 `updated_at` | `datetime` | `not null` |
 
+* belongs_to: user
 
 ***
 ## `playlist` 
@@ -37,6 +40,8 @@
 `video_id` | `integer` | `not null, foreign key` |
 `order` | `integer` | `not null` |
 
+*belongs_to: user,
+*belongs_to: videos
 
 
          
