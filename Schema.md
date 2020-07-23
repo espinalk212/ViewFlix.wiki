@@ -1,7 +1,6 @@
 # Postgres Schema
 ***
-## `USER` 
-***
+## `user` 
 
 **Column Name** | **Data Type**  | **Details**
 ------------ | ------------- | ------------ 
@@ -15,28 +14,28 @@
 
 
 ***
-## `VIDEOS` 
-***
+## `videos` 
 
 **Column Name** | **Data Type**  | **Details**
 ------------ | ------------- | ------------ 
 `id` | `integer` | `not null, indexed, unique` |
 `title` | `string` | `not null` |
 `description`| `text` | `not null` |
-`genre` | `string` | `not null` |
-`rating` | `integer` | `not null` |
+`genre` | `string` | `not null`, indexed |
+`rating` | `integer` | `not null`, indexed |
 `created_at`| `datetime` | `not null` |
 `updated_at` | `datetime` | `not null` |
 
+
 ***
-## `USER'S VIDEOS` 
-***
+## `playlist` 
 
 **Column Name** | **Data Type**  | **Details**
 ------------ | ------------- | ------------ 
 `id` | `integer` | `not null, primary key` |
 `user_id` | `integer` | `not null, foreign key` |
 `video_id` | `integer` | `not null, foreign key` |
+`order` | `integer` | `not null` |
 
 
 
