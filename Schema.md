@@ -43,7 +43,7 @@
 `order` | `integer` | `not null` |
 
 * belongs_to: user
-* belongs_to: videos
+* belongs_to: video
 
 
          
