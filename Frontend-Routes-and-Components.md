@@ -15,6 +15,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/home`
      * `VideoIndexItem`
      * `VideoIndex`
+* `/search`
+     * `SearchForm`
 * `/videos/:id`
      * `VideoIndexItem`
 * `/playlists/:id`
