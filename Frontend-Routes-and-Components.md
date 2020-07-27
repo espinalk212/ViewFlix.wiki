@@ -5,7 +5,8 @@ Component organization:
       * (main component)
       * `Footer`
 
-* `/` 
+* `/`
+   * `splash` 
 * `/login`
      * `SessionForm`
 * `/signup`
