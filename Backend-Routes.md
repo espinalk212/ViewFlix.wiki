@@ -8,7 +8,7 @@
 
 ### `session`
 * `POST /api/session` - log in
-* 'DELETE /api/session` - log out
+* `DELETE /api/session` - log out
 
 ### videos 
 *  `GET /api/videos` - get videos in database
