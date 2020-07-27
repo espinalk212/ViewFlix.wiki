@@ -19,7 +19,7 @@
 
 ### `playlists`
 * `GET /api/playlists` - fetch a user's playlists
-* `GET /api/playlist/:id` - fetch a user's playlist
+* `GET /api/playlists/:id` - fetch a user's playlist
 * `POST /api/playlists` - create a playlist
 * `PATCH /api/playlists/:id` - edit the playlist 
 * `DELETE /api/playlists/:id` - delete the playlist
