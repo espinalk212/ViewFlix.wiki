@@ -9,16 +9,16 @@ Component organization:
 * `/login`
      * `SessionForm`
 * `/signup`
-      * `SessionForm`
+     * `SessionForm`
 * `/home`
-       * `VideoIndex`
-          ** `VideoIndexItem`
+      * `VideoIndex`
+         * `VideoIndexItem`
 * `/videos/:id`
-          * `VideoIndexItem`
+         * `VideoIndexItem`
 * `/playlists/:id`
-          * `VideoIndex`
+         * `VideoIndex`
 * `/playlists/:id/:edit`
-           * `VideoIndex`
+          * `VideoIndex`
 
 
 
