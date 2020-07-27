@@ -12,12 +12,12 @@ Component organization:
      * `SessionForm`
 * `/home`
      * `VideoIndexItem`
-          * `VideoIndex`
+     * `VideoIndex`
 * `/videos/:id`
      * `VideoIndexItem`
 * `/playlists/:id`
      * `VideoIndexItem`
-         * `PlaylistIndex`
+     * `PlaylistIndex`
 * `/playlists/:id/:edit`
      * `VideoIndexItem`
 
