@@ -1,7 +1,7 @@
 # **ViewFlix**
 Are you the ultimate movie buff? Any chance you are feeling down and need some comedies? Horror films? Documentaries? ViewFlix allows users to watch movies all from the comfort of their device.
 
-## 1. Hosting on Heroku (1 day, end of day July 27th)
+## 1. Hosting on Heroku (1 day, end of day July 28th)
 
 ## 2. Account Management (2 days, end of day July 29th)
 * ability to sign up, sign in
