@@ -11,14 +11,15 @@ Component organization:
 * `/signup`
      * `SessionForm`
 * `/home`
-     * `VideoIndex`
-          * `VideoIndexItem`
+     * `VideoIndexItem`
+          * `VideoIndex`
 * `/videos/:id`
      * `VideoIndexItem`
 * `/playlists/:id`
-     * `VideoIndex`
+     * `VideoIndexItem`
+          *PlaylistIndex
 * `/playlists/:id/:edit`
-     * `VideoIndex`
+     * `VideoIndexItem`
 
 
 
