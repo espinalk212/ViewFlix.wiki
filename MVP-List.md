@@ -11,11 +11,13 @@ Are you the ultimate movie buff? Any chance you are feeling down and need some c
 ## 3. Display Videos (2 days, end of day July 31st)
 * videos for the logged in user to watch
 * if not logged in redirected to sign up page
+* styled adequately
 
 
 ## 4. Genres (2 days, end of day August 2nd)
 * show movies based on genres
 * if not logged in redirected to sign up page
+* styled adequately
 
 
 ## 5. Search (1 day, end of day August 3rd) 
