@@ -17,7 +17,7 @@ Component organization:
      * `VideoIndexItem`
 * `/playlists/:id`
      * `VideoIndexItem`
-          *PlaylistIndex
+         * `PlaylistIndex`
 * `/playlists/:id/:edit`
      * `VideoIndexItem`
 
